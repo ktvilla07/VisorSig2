@@ -1,0 +1,21 @@
+/* Estilo básico para que el mapa tenga tamaño visible */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f0f0f0;
+}
+
+h1 {
+  margin: 20px 0;
+  color: #333;
+}
+
+#map {
+  height: 500px;
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto 30px auto;
+  border: 2px solid #444;
+  border-radius: 8px;
+}
